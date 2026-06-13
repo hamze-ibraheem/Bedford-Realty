@@ -1,0 +1,6 @@
+{
+  "name": "Bedford Realty",
+  "description": "A conversion-focused landing page for Bedford Realty USA Corp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
