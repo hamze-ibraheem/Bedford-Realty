@@ -72,56 +72,91 @@ export default function App() {
 
       {/* --- Hero Section --- */}
       <section className="relative bg-brand-blue text-white py-24 sm:py-32 lg:py-40 overflow-hidden isolate">
-        {/* Abstract background pattern for visual interest */}
+        {/* Premium Real Estate Background Image */}
+        <div className="absolute inset-0 -z-20">
+          <img 
+            src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1920&q=80"
+            alt="Stunning luxury apartment interior background"
+            className="w-full h-full object-cover select-none pointer-events-none brightness-[0.7] contrast-[1.05]"
+            referrerPolicy="no-referrer"
+          />
+        </div>
+        {/* Sophisticated gradient overlay for guaranteed text legibility */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-blue/95 via-brand-blue/85 to-[#111c34]/95 max-lg:bg-gradient-to-b max-lg:from-brand-blue/95 max-lg:to-[#111c34]/95" />
+        {/* Abstract subtle grid pattern overlay */}
         <div className="absolute inset-0 -z-10 opacity-10" 
              style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }} />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-brand-blue to-[#111c34]" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-              <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
-                Find Your Perfect <br/><span className="text-brand-gold italic">Apartment</span> Fast
-              </h1>
-              <p className="text-lg md:text-xl text-gray-200 mb-10 leading-relaxed font-light">
-                We're a family-owned team dedicated to making your rental search simple, fast, and completely stress-free. Move into a home you love.
-              </p>
-              
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <button 
-                  onClick={scrollToContact}
-                  className="w-full sm:w-auto bg-brand-gold hover:bg-brand-gold-hover text-brand-blue font-semibold px-8 py-4 rounded-md shadow-lg transform transition active:scale-95 text-lg"
-                >
-                  Find Your Apartment
-                </button>
-                <a 
-                  href="tel:+15551234567"
-                  className="w-full sm:w-auto flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-md font-medium transition-colors text-lg backdrop-blur-sm"
-                >
-                  <Phone className="w-5 h-5" />
-                  Call Us Now
-                </a>
-              </div>
-            </motion.div>
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            {/* Left Column: Headline and Call-To-Action */}
+            <div className="lg:col-span-7 text-center lg:text-left">
+              <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
+                <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+                  Find Your Perfect <br/><span className="text-brand-gold italic">Apartment</span> Fast
+                </h1>
+                <p className="text-lg md:text-xl text-gray-200 mb-10 leading-relaxed font-light">
+                  We're a family-owned team dedicated to making your rental search simple, fast, and completely stress-free. Move into a home you love.
+                </p>
+                
+                <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                  <button 
+                    onClick={scrollToContact}
+                    className="w-full sm:w-auto bg-brand-gold hover:bg-brand-gold-hover text-brand-blue font-semibold px-8 py-4 rounded-md shadow-lg transform transition active:scale-95 text-lg"
+                  >
+                    Find Your Apartment
+                  </button>
+                  <a 
+                    href="tel:+15551234567"
+                    className="w-full sm:w-auto flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-md font-medium transition-colors text-lg backdrop-blur-sm"
+                  >
+                    <Phone className="w-5 h-5" />
+                    Call Us Now
+                  </a>
+                </div>
+              </motion.div>
 
-            {/* Trust Badges */}
-            <motion.div 
-              initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 1 }}
-              className="mt-16 pt-8 border-t border-white/10 flex flex-wrap justify-center gap-6 sm:gap-12"
-            >
-              <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
-                <CheckCircle2 className="w-5 h-5 text-brand-gold" />
-                Family Owned
-              </div>
-              <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
-                <Zap className="w-5 h-5 text-brand-gold" />
-                Fast Process
-              </div>
-              <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
-                <MapPin className="w-5 h-5 text-brand-gold" />
-                Local Experts
-              </div>
-            </motion.div>
+              {/* Trust Badges */}
+              <motion.div 
+                initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 1 }}
+                className="mt-16 pt-8 border-t border-white/10 flex flex-wrap justify-center lg:justify-start gap-6 sm:gap-12"
+              >
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
+                  <CheckCircle2 className="w-5 h-5 text-brand-gold" />
+                  Family Owned
+                </div>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
+                  <Zap className="w-5 h-5 text-brand-gold" />
+                  Fast Process
+                </div>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-300 font-medium">
+                  <MapPin className="w-5 h-5 text-brand-gold" />
+                  Local Experts
+                </div>
+              </motion.div>
+            </div>
+
+            {/* Right Column: Hero Real Estate Showcase Image */}
+            <div className="lg:col-span-5 w-full flex justify-center">
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.2, duration: 0.8 }}
+                className="relative rounded-2xl overflow-hidden border-4 border-brand-gold/30 shadow-[0_20px_50px_rgba(0,0,0,0.3)] w-full max-w-md lg:max-w-full aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3]"
+              >
+                <img 
+                  src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+                  alt="Beautiful modern apartment building exterior under soft golden hour light"
+                  className="w-full h-full object-cover"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-blue/80 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 bg-brand-blue/80 backdrop-blur-sm p-4 rounded-lg border border-white/10 text-xs sm:text-sm text-gray-200">
+                  <div className="font-serif font-semibold text-brand-gold mb-0.5 text-base">Bedford Realty USA</div>
+                  Connecting renters with premier apartment communities since 2012.
+                </div>
+              </motion.div>
+            </div>
           </div>
         </div>
       </section>
@@ -220,8 +255,20 @@ export default function App() {
       </section>
 
       {/* --- Testimonials --- */}
-      <section className="py-24 bg-brand-blue text-white overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-24 bg-brand-blue text-white overflow-hidden isolate">
+        {/* Premium Real Estate Background Image */}
+        <div className="absolute inset-0 -z-20">
+          <img 
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80"
+            alt="Stunning modern skyscraper glass and steel exterior reflecting the warm sun"
+            className="w-full h-full object-cover select-none pointer-events-none brightness-[0.5] contrast-[1.1]"
+            referrerPolicy="no-referrer"
+          />
+        </div>
+        {/* Sophisticated gradient overlay for text readability and elegance */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-brand-blue/95 via-brand-blue/90 to-[#0f172a]/95" />
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div {...fadeInUp} className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="font-serif text-4xl font-bold mb-4">Highly Recommended</h2>
             <p className="text-gray-300 text-lg">Don't take our word for it. Here is what our long-term clients have to say.</p>
